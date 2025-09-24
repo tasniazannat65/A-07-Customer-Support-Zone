@@ -3,6 +3,14 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+.transition-btn{
+    @apply hover:bg-[#9F62F2] hover:text-white transform hover:-translate-y-1 transition duration-300 ease-in-out;
+}
+
+.inter-font{
+      font-family: "Inter", sans-serif;
+}
+
 
 
 
