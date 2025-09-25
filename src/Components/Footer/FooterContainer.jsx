@@ -45,13 +45,13 @@ const FooterContainer = () => {
                  <div className='space-y-3 lg:ml-24'>
                     <h3 className='text-xl font-medium text-white'>Social Links</h3>
                      <ul className='text-[#A1A1AA] space-y-3'>
-                        <li className='flex space-x-2'><img className=' w-5 h-5' src={twitterImg} alt="" />
+                        <li className='flex space-x-2'><img className=' w-5 h-5' src={twitterImg} alt="twitter" />
                             <span>@CS — Ticket System</span></li>
-                        <li className='flex space-x-2'><img className=' w-5 h-5' src={linkedinImg} alt="" />
+                        <li className='flex space-x-2'><img className=' w-5 h-5' src={linkedinImg} alt="linkedin" />
                             <span>@CS — Ticket System</span></li>
-                        <li className='flex space-x-2'><img className=' w-5 h-5' src={facebookImg} alt="" />
+                        <li className='flex space-x-2'><img className=' w-5 h-5' src={facebookImg} alt="facebook" />
                            <span> @CS — Ticket System</span></li>
-                        <li className='flex space-x-2'><img className=' w-5 h-5' src={emailImg} alt="" />
+                        <li className='flex space-x-2'><img className=' w-5 h-5' src={emailImg} alt="email" />
                             <span>support@cst.com</span></li>
                     </ul>
                 </div>
@@ -60,7 +60,7 @@ const FooterContainer = () => {
             
            </div>
             <div className='border-t-2'>
-                    <p className='text-[#FAFAFA] text-center mt-4'>© 2025 CS — Ticket System. All rights reserved.</p>
+                    <p className='text-[#FAFAFA] text-center pt-5 pb-5'>© 2025 CS — Ticket System. All rights reserved.</p>
                 </div>
            </Container>
           
