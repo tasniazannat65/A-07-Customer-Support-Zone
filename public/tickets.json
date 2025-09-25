@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1001,
+    "title": "Cannot log in after changing email address",
+    "description": "Customer changed their email address yesterday and is now unable to log in. Receiving an 'Invalid Credentials' error. Account is likely linked to the old email.",
+    "customer": "Sarah Jenkins",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-01-10"
+  },
+  {
+    "id": 1002,
+    "title": "Inquiry about refund status",
+    "description": "Customer initiated a return for order #RFN890 on 2025-09-15 and has not yet seen the refund processed on their statement. Needs an update.",
+    "customer": "Mark Olson",
+    "priority": "Medium",
+    "status": "Pending",
+    "createdAt": "2025-02-15"
+  },
+  {
+    "id": 1003,
+    "title": "Need assistance setting up Two-Factor Authentication (2FA)",
+    "description": "Customer is having trouble linking the mobile authenticator app to their account. Needs step-by-step guidance.",
+    "customer": "Elena Rodriguez",
+    "priority": "Low",
+    "status": "New",
+    "createdAt": "2025-03-01"
+  },
+  {
+    "id": 1004,
+    "title": "System crashed during checkout process",
+    "description": "Customer reports that the site became unresponsive and crashed after clicking the final 'Place Order' button. Unsure if the order went through.",
+    "customer": "David Chen",
+    "priority": "Urgent",
+    "status": "Open",
+    "createdAt": "2025-04-20"
+  },
+  {
+    "id": 1005,
+    "title": "Subscription cancellation request",
+    "description": "Customer wants to cancel their premium subscription immediately. States the cancellation option is not working on the user portal.",
+    "customer": "Jessica Lee",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-05-05"
+  },
+  {
+    "id": 1006,
+    "title": "Report of broken link in help center article",
+    "description": "Link to 'Troubleshooting Payment Issues' in the help section leads to a 404 error page.",
+    "customer": "Robert Green",
+    "priority": "Low",
+    "status": "New",
+    "createdAt": "2025-06-12"
+  },
+  {
+    "id": 1007,
+    "title": "Data export feature is failing intermittently",
+    "description": "Customer trying to export their monthly activity data, but the file generation fails without an error message 3 out of 5 attempts.",
+    "customer": "Maria Santos",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-07-28"
+  },
+  {
+    "id": 1008,
+    "title": "Question about custom enterprise pricing",
+    "description": "Potential large customer is asking for a tailored quote based on specific feature requirements and user volume.",
+    "customer": "Global Solutions Inc.",
+    "priority": "Medium",
+    "status": "New",
+    "createdAt": "2025-08-03"
+  },
+  {
+    "id": 1009,
+    "title": "Unauthorized charge on credit card",
+    "description": "Customer is disputing a charge of $49.99 on their statement that they did not authorize. Requires immediate investigation.",
+    "customer": "Tom Wilson",
+    "priority": "Urgent",
+    "status": "In Progress",
+    "createdAt": "2025-09-19"
+  },
+  {
+    "id": 1010,
+    "title": "Feature request: Add calendar integration",
+    "description": "Customer suggests integrating the platform's scheduling with external calendar apps like Google Calendar and Outlook.",
+    "customer": "Karen Brown",
+    "priority": "Low",
+    "status": "New",
+    "createdAt": "2025-10-24"
+  }
+]

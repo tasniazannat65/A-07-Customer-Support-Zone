@@ -7,7 +7,7 @@ import emailImg from '../../assets/Vector.png'
 
 const FooterContainer = () => {
     return (
-        <footer className='bg-black'>
+        <footer className='bg-black inter-font'>
              <Container>
            <div className='grid grid-cols-1  lg:grid-cols-5 py-10 lg:py-20 gap-y-5 lg:gap-y-0'>
              
@@ -42,7 +42,7 @@ const FooterContainer = () => {
                         <li>Join Us</li>
                     </ul>
                 </div>
-                 <div className='space-y-3 lg:ml-24'>
+                 <div className='space-y-3 lg:ml-20'>
                     <h3 className='text-xl font-medium text-white'>Social Links</h3>
                      <ul className='text-[#A1A1AA] space-y-3'>
                         <li className='flex space-x-2'><img className=' w-5 h-5' src={twitterImg} alt="twitter" />
