@@ -9,7 +9,7 @@ const FooterContainer = () => {
     return (
         <footer className='bg-black inter-font'>
              <Container>
-           <div className='grid grid-cols-1  lg:grid-cols-5 py-10 lg:py-20 gap-y-5 lg:gap-y-0'>
+           <div className='grid grid-cols-1  lg:grid-cols-5 py-10 lg:py-20 gap-y-10 lg:gap-y-0'>
              
                 <div className='w-[320px] h-[180px] space-y-3'>
                     <h3 className='font-bold text-2xl text-white'>CS — Ticket System</h3>
