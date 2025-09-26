@@ -1,8 +1,13 @@
 import React from 'react';
+import { toast } from 'react-toastify';
 
-const TicketStatus = ({ticket, removeProgressTask}) => {
+const TicketStatus = ({ticket, removeProgressTask, resolvedProgressTask}) => {
     const handleRemoveProgress =() =>{
         removeProgressTask(ticket)
+        toast('✅ Completed!!')
+        resolvedProgressTask(ticket)
+        
+        
     }
    
     return (

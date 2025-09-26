@@ -8,6 +8,7 @@ const TicketsCard = ({ticket,  selectedProgress, setSelectedProgress}) => {
     const handleProgress = (ticket) =>{
         
         setSelectedProgress([...selectedProgress, ticket]);
+        
         toast('✅ In Progress!!');
 
     }

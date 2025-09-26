@@ -15,6 +15,7 @@ const TicketsContainer = ({ticketsPromise,  selectedProgress, setSelectedProgres
                    
                     selectedProgress={selectedProgress}
                     setSelectedProgress={setSelectedProgress}
+                   
                 
                 ></TicketsCard>)
             }
