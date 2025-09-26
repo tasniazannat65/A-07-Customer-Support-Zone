@@ -1,13 +1,21 @@
 import React from 'react';
 import calenderImg from '../../../assets/ri_calendar-line.png'
+import { toast } from 'react-toastify';
 
 
 
-const TicketsCard = ({ticket}) => {
+const TicketsCard = ({ticket,  selectedProgress, setSelectedProgress}) => {
+    const handleProgress = (ticket) =>{
+        
+        setSelectedProgress([...selectedProgress, ticket]);
+        toast('In Progress!!');
+
+    }
+   
    
     return (
       
-              <div className=' rounded-sm bg-white shadow-sm p-4 space-y-3'>
+              <div onClick={()=>handleProgress(ticket)}  className=' rounded-sm bg-white shadow-sm p-4 space-y-3 cursor-pointer'>
             <div className='flex justify-between items-center'>
                 <h3 className='text-[#001931] font-medium text-lg'>{ticket.title}</h3>
              <div className={`flex items-center font-medium btn rounded-full ${ticket.status==='Open' && 'text-[#0B5E06] bg-[#B9F8CF] '} : ${ticket.status==='In Progress' && 'text-[#9C7700] bg-[#F8F3B9]'} :

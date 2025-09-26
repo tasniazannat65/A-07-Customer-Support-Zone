@@ -3,7 +3,7 @@ import bgImg1 from '../../../assets/vector1.png'
 import Container from '../../Container';
 import bgImg2 from '../../../assets/Group1.png'
 
-const Banner = () => {
+const Banner = ({selectedProgress}) => {
     return (
        <div>
        <Container>
@@ -15,7 +15,7 @@ const Banner = () => {
                 </div>
              <div className='absolute inset-0 z-10 flex flex-col justify-center items-center'>
                    <h2 className='text-white text-2xl'>In-Progress</h2>
-                <span className='text-white font-semibold text-6xl'>0</span>
+                <span className='text-white font-semibold text-6xl'>{selectedProgress.length}</span>
              </div>
             </div>
             <div className='bg-linear-to-r from-[#54CF68] to-[#00827A]  rounded-lg relative z-0'>
