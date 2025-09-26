@@ -9,6 +9,10 @@ const ticketsPromise = fetch('/tickets.json')
 
 const MainComponent = () => {
     const [selectedProgress, setSelectedProgress] = useState([]);
+    const removeProgressTask = (ticket)=>{
+        const filteredTask = selectedProgress.filter(resolved=>resolved.id !== ticket.id)
+       setSelectedProgress(filteredTask)
+    }
     return (
         <div className='bg-gray-200 inter-font'>
             
@@ -27,6 +31,7 @@ const MainComponent = () => {
                 </div>
                 <div className='col-span-1 lg:col-span-2 order-1 lg:order-2 '>
                         <TicketsStatus selectedProgress={selectedProgress}
+                        removeProgressTask={removeProgressTask}
                         ></TicketsStatus>
 
                 </div>
