@@ -9,7 +9,7 @@ const TicketsStatus = ({selectedProgress, removeProgressTask,resolvedProgress, r
     return (
         
            
-             <aside>
+             <aside className='mb-10'>
 
                    
                 
