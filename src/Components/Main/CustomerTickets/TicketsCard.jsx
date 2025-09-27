@@ -3,20 +3,19 @@ import calenderImg from '../../../assets/ri_calendar-line.png'
 import { toast } from 'react-toastify';
 
 
-
 const TicketsCard = ({ticket,  selectedProgress, setSelectedProgress}) => {
     const handleProgress = (ticket) =>{
         
         setSelectedProgress([...selectedProgress, ticket]);
         
+       
+    
         toast('✅ In Progress!!');
+        
 
     }
-   
-   
     return (
-      
-              <div onClick={()=>handleProgress(ticket)}  className=' rounded-sm bg-white shadow-sm p-4 space-y-3 cursor-pointer'>
+               <div onClick={()=>handleProgress(ticket)}  className=' rounded-sm bg-white shadow-sm p-4 space-y-3 cursor-pointer'>
             <div className='flex justify-between items-center'>
                 <h3 className='text-[#001931] font-medium text-lg'>{ticket.title}</h3>
              <div className={`flex items-center font-medium btn rounded-full ${ticket.status==='Open' ? 'text-[#0B5E06] bg-[#B9F8CF]' : ticket.status==='In Progress' ? 'text-[#9C7700] bg-[#F8F3B9]' : ticket.status==='New' ? 'text-[#F83044] bg-[#f8304461]' : ticket.status==='Pending' ? 'text-[#e56717] bg-[#ffa50069]' : ''} `}>
@@ -35,14 +34,13 @@ const TicketsCard = ({ticket,  selectedProgress, setSelectedProgress}) => {
             <div className='flex space-x-2'>
             <h4 className='text-[#627382]'>{ticket.customer}</h4>
              
-            <img className='ml-2' src={calenderImg} alt="calender" />
+            <img className='ml-2 w-6 h-6' src={calenderImg} alt="calender" />
             <p className='text-[#627382]'>{ticket.createdAt}</p>
            
             </div>
            </div>
             
         </div>
-
     );
 };
 

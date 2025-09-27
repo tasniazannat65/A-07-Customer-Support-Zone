@@ -21,6 +21,8 @@ const TicketsStatus = ({selectedProgress, removeProgressTask,resolvedProgress, r
                     selectedProgress.length===0 ? <p className='text-[#627382] text-center'>No task in progress.Select a ticket to add to Task Status</p>: selectedProgress.map(ticket=> <TicketStatus key={ticket.id} ticket={ticket}
                         removeProgressTask={removeProgressTask}
                         resolvedProgressTask={resolvedProgressTask}
+                       
+                        
                         
                     
                     ></TicketStatus>)
@@ -33,6 +35,7 @@ const TicketsStatus = ({selectedProgress, removeProgressTask,resolvedProgress, r
                 {
                     resolvedProgress.length === 0 ? <p className='text-[#627382] text-center'>No resolved tasks yet.</p> : resolvedProgress.map( ticket=> <Resolved key={ticket.id} ticket={ticket}
                         resolvedProgressTask={resolvedProgressTask}
+                        
                         
                       
 
