@@ -8,6 +8,7 @@ const Resolved = ({ticket}) => {
             <h1 className='text-[#001931] font-medium text-lg'>{ticket.title}</h1>
             <p className='text-[#02A53B]'>✔️ Completed</p>
             
+            
         </div>
     );
 };

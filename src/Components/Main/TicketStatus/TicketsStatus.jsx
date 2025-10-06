@@ -37,6 +37,7 @@ const TicketsStatus = ({selectedProgress, removeProgressTask,resolvedProgress, r
                         resolvedProgressTask={resolvedProgressTask}
                         
                         
+                        
                       
 
                     

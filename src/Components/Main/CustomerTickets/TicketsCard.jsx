@@ -10,7 +10,10 @@ const TicketsCard = ({ticket,  selectedProgress, setSelectedProgress}) => {
         
        
     
-        toast('✅ In Progress!!');
+       if(selectedProgress){
+         toast.success('In Progress!!');
+         return;
+       }
         
 
     }

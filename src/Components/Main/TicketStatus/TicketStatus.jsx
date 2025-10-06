@@ -5,7 +5,7 @@ const TicketStatus = ({ticket,  removeProgressTask, resolvedProgressTask}) => {
     const handleRemoveProgress =() =>{
         removeProgressTask(ticket)
     
-        toast('✅ Completed!!')
+       toast.success('Completed!!');
         resolvedProgressTask(ticket)
         
         
